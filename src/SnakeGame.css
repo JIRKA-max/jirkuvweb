@@ -1,0 +1,95 @@
+/* Snake hra */
+.snake-game {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+.snake-game h2 {
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.score {
+  font-size: 24px;
+  font-weight: bold;
+  color: #4caf50;
+  margin-bottom: 20px;
+}
+
+.game-board {
+  position: relative;
+  border: 3px solid #333;
+  background-color: #f0f0f0;
+  margin: 20px 0;
+}
+
+.snake-segment {
+  position: absolute;
+  background-color: #4caf50;
+  border: 1px solid #45a049;
+  border-radius: 2px;
+}
+
+.food {
+  position: absolute;
+  background-color: #ff5722;
+  border-radius: 50%;
+}
+
+.start-button {
+  padding: 15px 30px;
+  font-size: 18px;
+  background-color: #2196f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin: 20px 0;
+  transition: transform 0.2s;
+}
+
+.start-button:hover {
+  background-color: #1976d2;
+  transform: scale(1.05);
+}
+
+.game-over {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  z-index: 10;
+}
+
+.game-over h3 {
+  color: #f44336;
+  margin: 0 0 10px 0;
+}
+
+.game-over button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  font-size: 16px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.game-over button:hover {
+  background-color: #45a049;
+}
+
+.controls {
+  margin-top: 20px;
+  color: #666;
+  font-size: 14px;
+}

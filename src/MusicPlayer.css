@@ -1,0 +1,44 @@
+/* Tlačítko pro hudbu */
+.music-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding: 12px 20px;
+  background-color: #e74c3c;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.2s;
+}
+
+.music-button:hover {
+  background-color: #c0392b;
+  transform: scale(1.05);
+}
+
+/* Přehrávač */
+.music-player {
+  position: fixed;
+  bottom: 80px;
+  right: 20px;
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 999;
+}
+
+.music-player h3 {
+  margin: 0 0 10px 0;
+  color: #333;
+  text-align: center;
+}
+
+.music-player iframe {
+  border-radius: 8px;
+  border: none;
+}

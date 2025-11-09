@@ -4,3 +4,5 @@
 - budeme psát web v typescriptu a reactu
 - vždy používej typescript, eslint a prettier, před dokončením úkolu vždy spusť "ai-check" - vytvoř si node script, který pustí typecheck a lintery
 - odepisuj vždy česky, piš stručné komentáře v kódu
+
+ahoj

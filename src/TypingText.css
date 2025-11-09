@@ -1,0 +1,23 @@
+/* Animovaný typing text */
+.typing-text-animated {
+  display: inline-block;
+  min-height: 3rem;
+}
+
+/* Blikající kurzor */
+.cursor {
+  display: inline-block;
+  animation: blink 1s infinite;
+  margin-left: 5px;
+}
+
+@keyframes blink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  51%,
+  100% {
+    opacity: 0;
+  }
+}

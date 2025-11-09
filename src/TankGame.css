@@ -1,0 +1,168 @@
+.tank-game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  color: white;
+}
+
+.tank-game-container h1 {
+  margin-bottom: 10px;
+  font-size: 2.5em;
+  background: linear-gradient(
+    90deg,
+    #ff6b6b,
+    #4ecdc4,
+    #45b7d1,
+    #96ceb4,
+    #ffeaa7,
+    #dfe6e9,
+    #fd79a8
+  );
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: rainbow 3s ease infinite;
+}
+
+@keyframes rainbow {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.tank-score {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+  color: #ffeaa7;
+  font-weight: bold;
+}
+
+.tank-game-board {
+  position: relative;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+  border: 3px solid #0f3460;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 0 20px rgba(15, 52, 96, 0.5);
+}
+
+.tank {
+  position: absolute;
+  background-color: #2ecc71;
+  border: 2px solid #27ae60;
+  border-radius: 5px;
+  transition: transform 0.1s;
+}
+
+.tank-up {
+  transform: rotate(0deg);
+}
+
+.tank-down {
+  transform: rotate(180deg);
+}
+
+.tank-left {
+  transform: rotate(-90deg);
+}
+
+.tank-right {
+  transform: rotate(90deg);
+}
+
+.tank::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 15px;
+  background-color: #27ae60;
+  left: 50%;
+  transform: translateX(-50%);
+  top: -10px;
+}
+
+.bullet {
+  position: absolute;
+  background-color: #f39c12;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #f39c12;
+}
+
+.enemy {
+  position: absolute;
+  background-color: #e74c3c;
+  border: 2px solid #c0392b;
+  border-radius: 5px;
+}
+
+.enemy::after {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 12px;
+  background-color: #c0392b;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -8px;
+}
+
+.tank-start,
+.tank-game-over {
+  text-align: center;
+  padding: 30px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+.tank-start h2,
+.tank-game-over h2 {
+  margin-bottom: 20px;
+  font-size: 2em;
+  color: #ffeaa7;
+}
+
+.tank-start p {
+  font-size: 1.2em;
+  margin: 10px 0;
+  color: #dfe6e9;
+}
+
+.tank-game-over p {
+  font-size: 1.5em;
+  margin: 15px 0;
+  color: #74b9ff;
+}
+
+.tank-start-button {
+  margin-top: 20px;
+  padding: 15px 40px;
+  font-size: 1.3em;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s;
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+.tank-start-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(102, 126, 234, 0.6);
+}
+
+.tank-start-button:active {
+  transform: translateY(-1px);
+}
